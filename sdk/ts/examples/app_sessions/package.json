@@ -10,7 +10,7 @@
     "@yellow-org/sdk": "file:../..",
     "decimal.js": "^10.4.3",
     "viem": "^2.50.4",
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
